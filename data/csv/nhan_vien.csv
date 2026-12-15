@@ -1,0 +1,17 @@
+ma_nv,ho_ten,vai_tro,bac_tho,ma_ca
+NV-001,Điều dưỡng 01 (giả định),công nhân,3,CA1
+NV-002,Điều dưỡng 02 (giả định),công nhân,4,CA1
+NV-003,Điều dưỡng 03 (giả định),công nhân,5,CA1
+NV-004,Điều dưỡng 04 (giả định),công nhân,3,CA1
+NV-005,Điều dưỡng 05 (giả định),công nhân,4,CA1
+NV-006,Tổ trưởng CA1 (giả định),tổ trưởng,6,CA1
+NV-007,Điều dưỡng 07 (giả định),công nhân,3,CA2
+NV-008,Điều dưỡng 08 (giả định),công nhân,4,CA2
+NV-009,Điều dưỡng 09 (giả định),công nhân,5,CA2
+NV-010,Điều dưỡng 10 (giả định),công nhân,3,CA2
+NV-011,Điều dưỡng 11 (giả định),công nhân,4,CA2
+NV-012,Tổ trưởng CA2 (giả định),tổ trưởng,6,CA2
+NV-013,Nhân viên QC 13 (giả định),QC,,CA1
+NV-014,Nhân viên QC 14 (giả định),QC,,CA2
+NV-015,Nhân viên kế hoạch 15 (giả định),kế hoạch,,CA1
+NV-016,Quản đốc 16 (giả định),quản đốc,,CA1

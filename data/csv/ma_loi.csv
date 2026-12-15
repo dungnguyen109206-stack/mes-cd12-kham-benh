@@ -1,0 +1,8 @@
+ma_loi,ten_loi,ma_tram_phat_sinh,muc_do,huong_xu_ly
+L-01,Nhập sai thông tin hành chính,T1,nhẹ,sửa hồ sơ
+L-02,Đo sai sinh hiệu,T2,nhẹ,đo lại
+L-03,Thiếu chỉ số sinh hiệu,T2,nhẹ,đo bổ sung
+L-04,Chỉ định thiếu cận lâm sàng,T3,nặng,chỉ định bổ sung
+L-05,"Mẫu xét nghiệm hỏng, đông",T4,nặng,lấy lại mẫu
+L-06,"Phim mờ, chụp lại",T4,nhẹ,chụp lại
+L-07,"Sai, thiếu kết quả khi trả",T5,nặng,"đối chiếu, trả lại"
