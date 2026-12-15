@@ -1,0 +1,8 @@
+ma_loi,ten_loi,ma_tram_phat_sinh,muc_do,huong_xu_ly
+L-01,Phôi cắt sai chiều dài,T1,nặng,loại bỏ
+L-02,Bề mặt nhám,T2,nhẹ,gia công lại
+L-03,Sai đường kính,T2,nặng,loại bỏ
+L-04,Rãnh then lệch tâm,T3,nặng,loại bỏ
+L-05,Độ cứng không đạt,T4,nặng,nhiệt luyện lại
+L-06,Nứt sau tôi,T4,nặng,loại bỏ
+L-07,"Gỉ, va đập khi đóng gói",T5,nhẹ,làm sạch đóng lại

@@ -1,0 +1,6 @@
+ma_san_pham,ma_tram,dac_tinh,gia_tri_danh_nghia,dung_sai_duoi,dung_sai_tren,don_vi,phuong_phap,tan_suat
+SP-001,T1,Chiều dài phôi,255,-1,1,mm,Thước cặp,1/10 chiếc
+SP-001,T2,Đường kính bậc chính,35,-0.02,0.02,mm,Panme,1/5 chiếc
+SP-001,T3,Chiều rộng rãnh then,10,-0.03,0.03,mm,Calip,1/5 chiếc
+SP-001,T4,Độ cứng bề mặt,52,-2,2,HRC,Máy đo độ cứng,1/10 chiếc
+SP-001,T5,Ngoại quan & bao gói,0,0,0,lỗi,Mắt thường,100%
